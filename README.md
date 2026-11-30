@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./logo.svg" alt="TrimPDF Logo" width="80" />
+<img src="./icon.svg" alt="TrimPDF Logo" width="80" />
 
 # TrimPDF
 
