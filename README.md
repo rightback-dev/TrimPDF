@@ -5,8 +5,8 @@
 **Free, No-Signup Online PDF Editor, Redactor, Merger & Compressor**
 
 [![Website](https://shields.io)](https://trimpdf.app)
-[![Privacy](https://shields.io)]([https://trimpdf.app](https://trimpdf.app/privacy/))
-[![FAQ](https://shields.io)]([https://trimpdf.app](https://trimpdf.app/faq/))
+[![Privacy](https://shields.io)](https://trimpdf.app/privacy/)
+[![FAQ](https://shields.io)](https://trimpdf.app/faq/)
 
 [Launch TrimPDF Web App](https://trimpdf.app) · [Report a Bug](../../issues/new) · [Suggest a Tool](../../issues/new)
 
