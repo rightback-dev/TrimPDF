@@ -31,23 +31,23 @@ All processing happens directly in your browser memory. Files are never transmit
 
 | Tool | Description |
 | :--- | :--- |
-| **[Edit PDF](https://trimpdf.app)** | Modify existing text directly inside a PDF while preserving the original font family, size, and color. |
-| **[Redact PDF](https://trimpdf.app)** | Permanently black out confidential text and sensitive information (not just superficial black boxes). |
-| **[Annotate PDF](https://trimpdf.app)** | Highlight text, draw freehand, and add custom notes across pages. |
-| **[Sign PDF](https://trimpdf.app)** | Add electronic signatures by drawing, typing, uploading an image, or signing via your phone. |
-| **[Trim PDF](https://trimpdf.app)** | Cut off excess white margins or crop PDF pages to custom dimensions. |
-| **[Split PDF](https://trimpdf.app)** | Extract individual pages or split custom page ranges into separate PDF documents. |
-| **[Reorder Pages](https://trimpdf.app)** | Visually drag and drop PDF pages into your exact preferred sequence. |
-| **[Rotate PDF](https://trimpdf.app)** | Fix sideways or upside-down pages individually or across an entire document. |
-| **[Delete PDF Pages](https://trimpdf.app)** | Permanently strip unwanted pages from a PDF file in seconds. |
+| **[Edit PDF](https://trimpdf.app/edit-pdf)** | Modify existing text directly inside a PDF while preserving the original font family, size, and color. |
+| **[Redact PDF](https://trimpdf.app/redact-pdf)** | Permanently black out confidential text and sensitive information (not just superficial black boxes). |
+| **[Annotate PDF](https://trimpdf.app/annotate-pdf)** | Highlight text, draw freehand, and add custom notes across pages. |
+| **[Sign PDF](https://trimpdf.app/sign-pdf)** | Add electronic signatures by drawing, typing, uploading an image, or signing via your phone. |
+| **[Trim PDF](https://trimpdf.app/trim-pdf)** | Cut off excess white margins or crop PDF pages to custom dimensions. |
+| **[Split PDF](https://trimpdf.app/split-pdf)** | Extract individual pages or split custom page ranges into separate PDF documents. |
+| **[Reorder Pages](https://trimpdf.app/reorder-pdf)** | Visually drag and drop PDF pages into your exact preferred sequence. |
+| **[Rotate PDF](https://trimpdf.app/rotate-pdf)** | Fix sideways or upside-down pages individually or across an entire document. |
+| **[Delete PDF Pages](https://trimpdf.app/delete-pdf)** | Permanently strip unwanted pages from a PDF file in seconds. |
 
 ### 2. Fast Server Tools (Ephemeral Processing · Immediate Deletion)
 Heavy compute operations run on high-speed servers and are purged automatically.
 
 | Tool | Description |
 | :--- | :--- |
-| **[Merge PDF](https://trimpdf.app)** | Combine multiple PDF files into a single document in any order. |
-| **[Compress PDF](https://trimpdf.app)** | Reduce large PDF file sizes so they are lightweight enough to email or upload. |
+| **[Merge PDF](https://trimpdf.app/merge-pdf)** | Combine multiple PDF files into a single document in any order. |
+| **[Compress PDF](https://trimpdf.app/compress-pdf)** | Reduce large PDF file sizes so they are lightweight enough to email or upload. |
 
 ---
 
