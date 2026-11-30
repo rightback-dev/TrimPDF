@@ -10,7 +10,9 @@
 
 [Launch TrimPDF Web App](https://trimpdf.app) · [Report a Bug](../../issues/new) · [Suggest a Tool](../../issues/new)
 
-</div>
+<div align="center">
+<br><br>
+<img src=""https://github.com/user-attachments/assets/68f66855-a81e-4aec-b77a-ff16a6796595"" alt="TrimPDF Homepage" width="800" />
 
 ---
 
