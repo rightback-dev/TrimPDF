@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="./logo.svg" alt="TrimPDF Logo" width="80" />
+
 # TrimPDF
 
 **Free, No-Signup Online PDF Editor, Redactor, Merger & Compressor**
