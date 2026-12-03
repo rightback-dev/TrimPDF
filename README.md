@@ -15,6 +15,9 @@
 
 ---
 
+> **SaaSHub Launch:** TrimPDF is in the running for SaaSHub's daily launch lineup. If the tools are useful to you, [confirm your support with an email on SaaSHub](https://www.saashub.com/launch/s/trimpdf-app) — three confirmations are enough to put it in the lineup. *(Temporary note — remove after the launch.)*
+
+---
 
 ## Overview
 
