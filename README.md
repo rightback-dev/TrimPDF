@@ -63,6 +63,16 @@ Heavy compute operations run on high-speed servers and are purged automatically.
 
 ---
 
+## Testimonials
+
+No testimonials have been published yet. Want to be the first?
+
+* **Leave feedback:** write a message, record audio or record a video in about two minutes on our [PostYourStartup testimonial wall](https://postyourstartup.com/testimonial/trimpdf).
+* **See them on the site:** [trimpdf.app/testimonials](https://trimpdf.app/testimonials/) (also available in [Italian](https://trimpdf.app/it/testimonials/)).
+* **How we publish:** only real feedback shared with permission. A first name or initials is enough — please don't include personal or confidential details. No paid or incentivised reviews. The site page is plain text with no third-party widget.
+
+---
+
 ## Roadmap & Feedback
 
 This repository serves as the public documentation hub, changelog, and community feedback tracker for **[trimpdf.app](https://trimpdf.app)**.
